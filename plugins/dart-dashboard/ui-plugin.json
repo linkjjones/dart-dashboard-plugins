@@ -1,0 +1,18 @@
+{
+  "id": "dart-dashboard",
+  "label": "DART Dashboard",
+  "icon": "DASHBOARD",
+  "category": "workflow",
+  "main": "screens/main.py",
+  "description": "Multi-view ticket and PR dashboard with Jira/GitHub sync",
+  "permissions": [
+    "jira:read",
+    "github:read",
+    "sqlite:tickets:read",
+    "sqlite:tickets:write",
+    "sqlite:pr_queue:read",
+    "sqlite:pr_queue:write"
+  ],
+  "config_schema": {},
+  "beta": true
+}

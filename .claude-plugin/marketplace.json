@@ -1,0 +1,12 @@
+{
+  "name": "dart-dashboard-plugins",
+  "owner": { "name": "DART Team" },
+  "description": "DART Dashboard and related plugins for Escalations Engineering",
+  "plugins": [
+    {
+      "name": "dart-dashboard",
+      "source": "./plugins/dart-dashboard",
+      "description": "Comprehensive ticket and PR tracking dashboard with multiple view modes"
+    }
+  ]
+}

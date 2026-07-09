@@ -1,0 +1,5 @@
+{
+  "name": "dart-dashboard",
+  "version": "0.1.0",
+  "description": "DART Dashboard with kanban, table, card views, tested fixes, PR queue, and meeting briefing"
+}
